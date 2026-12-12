@@ -1,34 +1,32 @@
 # Ci Nie · AI Agent Systems & Research
 
-**让智能体在行动前，先验证。**
+**从学习型 Agent 到 Agentic OS，再到科学观测与物理世界。**
 
-I build agents that check their work before acting. In a document, that means tracing each number to its source. In a group chat, it means checking a draft before sending. On simulated lunar terrain, it means testing the next step before the robot moves.
+[个人主页 · Portfolio](https://codezzzsleep.github.io/)　/　[月面驾驶试玩](https://codezzzsleep.github.io/next-zenith-beforestep/play.html)　/　[Email](mailto:codezzzsleep@gmail.com)
 
-[Portfolio](https://codezzzsleep.github.io/) · [Drive BeforeStep](https://codezzzsleep.github.io/next-zenith-beforestep/play.html) · [Email](mailto:codezzzsleep@gmail.com)
+I started by tracing numbers back to papers. Working on agent runtimes taught me to trace what happened during a task. Now I’m exploring how agents can reason about what they cannot directly observe.
 
-## Selected work
+### 01　Learning Agents · 从读论文开始
 
-| Project | What I built | Recognition |
-| --- | --- | --- |
-| [BeforeStep · 先见一步](https://codezzzsleep.github.io/next-zenith-beforestep/play.html) | Test several hypotheses about occluded terrain with Lux3D and MuJoCo before a wheeled-legged robot crosses it. | [Aholo 3D AI · Global Top 50](https://www.aholo.cn/hackathon/top50) |
-| [OnCue · 群聊试映室](https://codezzzsleep.github.io/OnCue/) | Draft three ways to say something, check facts in code, and leave the final send decision to the person. | GOSIM 2026 · Agentic App, 1st Prize |
-| [Agentic Observer](https://codezzzsleep.github.io/gosim26-agentic-observer/) | Plan telescope exposures numerically and use a language model to diagnose instrument faults from logs. | GOSIM 2026 · 3rd Prize |
-| [MinerU Data Agent](https://codezzzsleep.github.io/mineru-data-agent/) | Extract data from complex documents with a source reference for each result. | MDIC 2026 · 3rd Prize |
+整理文献时，我想知道一个数字来自哪张表、对应什么实验条件。为此，我在 [MinerU Data Agent](https://codezzzsleep.github.io/mineru-data-agent/) 里把资料获取、按需解析、校验和失败恢复串成一套 Harness，获 MDIC 2026 三等奖。做 [research-ppt-skill](https://github.com/codezzzsleep/research-ppt-skill) 时，我又把这种追溯能力带到了组会幻灯片里。
 
-## Open source
+### 02　Agentic OS · 从应用走到运行时
 
-I work on recovery and consistency across agent runtimes. The links below show my merged pull requests, filtered by author.
+文档可以事后复核，群消息却需要在发送前把关。在 Rinx 上开发 [OnCue](https://codezzzsleep.github.io/OnCue/) 时，我让模型起草、程序核对，人来决定是否发送。这个项目获得了 GOSIM 2026 智能体应用一等奖。
 
-- [SoduWork · merged PRs](https://github.com/mdiri-ai/SoduWork/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) — offline permissions, queue isolation and execution records.
-- [ANOLISA · merged PRs](https://github.com/agentic-os-org/ANOLISA/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) — failed memory edits, skill indexing and recovery after interruptions.
+再往下一层，如果写入失败，应用如何知道操作有没有成功？我在 [ANOLISA](https://github.com/agentic-os-org/ANOLISA/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) 参与修复了[记忆编辑失败时的结果记录](https://github.com/agentic-os-org/ANOLISA/pull/11038)和[任务中断后的恢复](https://github.com/agentic-os-org/ANOLISA/pull/10993)等问题。
 
-### Tools I maintain
+### 03　Personal Agent · 从一次执行到跨会话协作
 
-- [WebDCC](https://github.com/codezzzsleep/WebDCC) brings DeepSeek Harness, Codex and Claude Code into one self-hosted workspace.
-- [Project Memory](https://github.com/codezzzsleep/project-memory-skill) helps agents resume work across sessions and projects.
-- [research-ppt-skill](https://github.com/codezzzsleep/research-ppt-skill) turns papers into editable slides for lab meetings and keeps numerical claims traceable to the paper.
+换一个助手，昨天的工作还能接着做吗？我用 [WebDCC](https://github.com/codezzzsleep/WebDCC) 把 DeepSeek Harness、Codex 和 Claude Code 放进一个工作台，用 [Project Memory](https://github.com/codezzzsleep/project-memory-skill) 核对项目记录和机器上的实际进度。在 [SoduWork](https://github.com/mdiri-ai/SoduWork/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) 社区，我也参与了队列会话隔离、权限回归和执行记录一致性方面的修复。
 
-## Questions I'm exploring
+### 04　Agents for Science & Robotics · 从可查询的状态到看不见的地形
 
-- **Embodied AI** — When a robot can only see part of a scene, which actions remain safe across multiple plausible reconstructions?
-- **Voice-first interfaces** — When a wearable knows where you are and what you are looking at, what can you leave unsaid?
+在电脑上可以查进程和 Git。换到物理世界，智能体有时只能看到一部分现场。
+
+在 [Agentic Observer](https://codezzzsleep.github.io/gosim26-agentic-observer/) 里，我们用数值规划安排模拟巡天，让大模型从日志里判断故障，获 GOSIM 2026 三等奖。在 [BeforeStep](https://codezzzsleep.github.io/next-zenith-beforestep/play.html) 里，我们用 Lux3D 推测月岩背后的多种地形，再让轮腿机器人在 MuJoCo 里逐一试走。项目入选 [Aholo 全球 3D AI 黑客松 Top 50](https://www.aholo.cn/hackathon/top50)。
+
+### Research · 接下来想弄清楚的事
+
+- **具身智能**　当几种地形都能解释同一张图像，机器人应该继续走，还是先换个角度观察？
+- **Voice-first OS**　当人说“那个”，可穿戴设备能否利用视线和空间上下文理解指代，什么时候还需要追问？
