@@ -1,22 +1,34 @@
-# Hi, I'm Ci Nie (`codezzzsleep`)
+# Ci Nie · AI Agent Systems & Research
 
-AI Agent Engineer & ML Researcher — building verifiable agent harnesses, personal multi-agent tools, and embodied spatial systems.
+**让智能体在行动前，先验证。**
 
-**[Portfolio → codezzzsleep.github.io](https://codezzzsleep.github.io/)** &nbsp;·&nbsp; **[Email](mailto:codezzzsleep@gmail.com)**
+I build agents that check their work before acting. In a document, that means tracing each number to its source. In a group chat, it means checking a draft before sending. On simulated lunar terrain, it means testing the next step before the robot moves.
 
----
+[Portfolio](https://codezzzsleep.github.io/) · [Drive BeforeStep](https://codezzzsleep.github.io/next-zenith-beforestep/play.html) · [Email](mailto:codezzzsleep@gmail.com)
 
-### Focus
+## Selected work
 
-- **AI Agent Engineering**. Vertical document harnesses ([MinerU Data Agent](https://github.com/codezzzsleep/mineru-data-agent)) and AI Native OS apps ([OnCue](https://github.com/codezzzsleep/OnCue))
-- **Personal Agent**. [WebDCC](https://github.com/codezzzsleep/WebDCC) for multi-agent workspaces and [Project Memory Skill](https://github.com/codezzzsleep/project-memory-skill) for cross-project memory and session recovery
-- **Open Source**. External contributor to [SoduWork](https://github.com/mdiri-ai/SoduWork/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) (9.5k+ ★, 39 merged PRs) and [ANOLISA](https://github.com/agentic-os-org/ANOLISA/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) (13 merged PRs across memory / skillfs / sight / sec-core) — from application tooling to Agentic OS runtime
-- **Research Directions** — AI Agent for Science in embodied intelligence, and Voice-first OS interfaces for spatial computing and wearable devices
-- **Exploring Next** — AI Agent for Science × Embodied Intelligence ([BeforeStep](https://github.com/codezzzsleep/next-zenith-beforestep), [Agentic Observer](https://github.com/codezzzsleep/gosim26-agentic-observer)), and Voice-first OS for spatial computing & wearables
+| Project | What I built | Recognition |
+| --- | --- | --- |
+| [BeforeStep · 先见一步](https://codezzzsleep.github.io/next-zenith-beforestep/play.html) | Test several hypotheses about occluded terrain with Lux3D and MuJoCo before a wheeled-legged robot crosses it. | [Aholo 3D AI · Global Top 50](https://www.aholo.cn/hackathon/top50) |
+| [OnCue · 群聊试映室](https://codezzzsleep.github.io/OnCue/) | Draft three ways to say something, check facts in code, and leave the final send decision to the person. | GOSIM 2026 · Agentic App, 1st Prize |
+| [Agentic Observer](https://codezzzsleep.github.io/gosim26-agentic-observer/) | Plan telescope exposures numerically and use a language model to diagnose instrument faults from logs. | GOSIM 2026 · 3rd Prize |
+| [MinerU Data Agent](https://codezzzsleep.github.io/mineru-data-agent/) | Extract data from complex documents with a source reference for each result. | MDIC 2026 · 3rd Prize |
 
-### Highlights
+## Open source
 
-- **Global Top 50 at the Aholo 3D AI Hackathon**. Team Next Zenith's [BeforeStep · 先见一步](https://github.com/codezzzsleep/next-zenith-beforestep) combines single-view 3D reconstruction with physics simulation to plan how wheel-legged robots cross terrain hidden from view. [Official selection](https://www.aholo.cn/hackathon/top50)
-- **GOSIM 2026** — 1st Prize, Agentic App ([OnCue](https://create.gosim.org/agenticapp26/#winners)) &amp; 3rd Prize / Final 6th, Agentic Observer ([Leaderboard](https://create.gosim.org/survey26/platform/leaderboard/final-hidden))
-- **MDIC 2026** — 3rd Prize, Agent Capability Track ([MinerU Data Agent](https://mineru.net/MDIC2026/competition))
-- **Open Source**. 39 merged PRs in [SoduWork](https://github.com/mdiri-ai/SoduWork/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) and 13 in [ANOLISA](https://github.com/agentic-os-org/ANOLISA/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged), spanning permission gates, session state, memory consistency, and OS runtime fixes
+I work on recovery and consistency across agent runtimes. The links below show my merged pull requests, filtered by author.
+
+- [SoduWork · merged PRs](https://github.com/mdiri-ai/SoduWork/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) — offline permissions, queue isolation and execution records.
+- [ANOLISA · merged PRs](https://github.com/agentic-os-org/ANOLISA/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) — failed memory edits, skill indexing and recovery after interruptions.
+
+### Tools I maintain
+
+- [WebDCC](https://github.com/codezzzsleep/WebDCC) brings DeepSeek Harness, Codex and Claude Code into one self-hosted workspace.
+- [Project Memory](https://github.com/codezzzsleep/project-memory-skill) helps agents resume work across sessions and projects.
+- [research-ppt-skill](https://github.com/codezzzsleep/research-ppt-skill) turns papers into editable slides for lab meetings and keeps numerical claims traceable to the paper.
+
+## Questions I'm exploring
+
+- **Embodied AI** — When a robot can only see part of a scene, which actions remain safe across multiple plausible reconstructions?
+- **Voice-first interfaces** — When a wearable knows where you are and what you are looking at, what can you leave unsaid?
