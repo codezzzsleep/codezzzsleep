@@ -29,4 +29,9 @@ I started by tracing numbers back to papers. Working on agent runtimes taught me
 ### Research · 接下来想弄清楚的事
 
 - **具身智能**　当几种地形都能解释同一张图像，机器人应该继续走，还是先换个角度观察？
-- **Voice-first OS**　当人说“那个”，可穿戴设备能否利用视线和空间上下文理解指代，什么时候还需要追问？
+
+### Voice-first OS · 从机器人看环境，到智能眼镜理解人的意图
+
+我参加了 [Spatial Joy 2026 Rokid 全球开发大赛](https://spatialjoy.rokid.com/2026/)。
+
+在 BeforeStep 里，我关心的是机器人能从眼前的场景推断出什么。换到智能眼镜上，我想把问题反过来：人看着货架说“帮我看看那个”，智能体能否结合视线和物品的位置，判断人指的是哪一件？如果两件东西挨得很近，它什么时候该追问一句“左边那件吗？”
