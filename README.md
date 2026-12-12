@@ -10,7 +10,7 @@ AI Agent Engineer & ML Researcher — building verifiable agent harnesses, perso
 
 - **AI Agent Engineering**. Vertical document harnesses ([MinerU Data Agent](https://github.com/codezzzsleep/mineru-data-agent)) and AI Native OS apps ([OnCue](https://github.com/codezzzsleep/OnCue))
 - **Personal Agent**. [WebDCC](https://github.com/codezzzsleep/WebDCC) for multi-agent workspaces and [Project Memory Skill](https://github.com/codezzzsleep/project-memory-skill) for cross-project memory and session recovery
-- **Open Source**. External contributor to [SoduWork](https://github.com/mdiri-ai/SoduWork/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) (10.5k+ ★, 44 merged PRs) and [ANOLISA](https://github.com/agentic-os-org/ANOLISA/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) (13 merged PRs across memory / skillfs / sight / sec-core) — from application tooling to Agentic OS runtime
+- **Open Source**. External contributor to [SoduWork](https://github.com/mdiri-ai/SoduWork/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) (10.5k+ ⭐, 44 merged PRs) and [ANOLISA](https://github.com/agentic-os-org/ANOLISA/pulls?q=is%3Apr+author%3Acodezzzsleep+is%3Amerged) (13 merged PRs across memory / skillfs / sight / sec-core) — from application tooling to Agentic OS runtime
 - **Research Directions** — AI Agent for Science in embodied intelligence, and Voice-first OS interfaces for spatial computing and wearable devices
 - **Exploring Next** — AI Agent for Science × Embodied Intelligence ([BeforeStep](https://github.com/codezzzsleep/next-zenith-beforestep), [Agentic Observer](https://github.com/codezzzsleep/gosim26-agentic-observer)), and Voice-first OS for spatial computing & wearables
 
